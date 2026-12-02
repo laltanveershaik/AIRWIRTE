@@ -1,6 +1,6 @@
 # AIRWRITE — Write Without Touching
 
-Designed & built for **U. RUSHANDRA REDDY**.
+Designed & built for **LAL THANVEER**.
 
 ## Run
 
@@ -32,7 +32,7 @@ Write **large, clear, separated block letters** inside the writing zone. Example
 
 `HELLO`
 
-`RUSHANDRA`
+`TYLER DURDEN`
 
 `123 + 45 = 168`
 
